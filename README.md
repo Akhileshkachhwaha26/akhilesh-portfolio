@@ -1,63 +1,37 @@
 # Akhilesh Kachhwaha — AI/ML Engineer Portfolio
 
-A modern, premium SaaS-inspired portfolio built with React, Vite, and Framer Motion.
+A modern portfolio built with React, Vite, and Framer Motion.
+
+---
+
+## Tech Stack
+
+- React 18 + Vite 5
+- Framer Motion (animations)
+- CSS Variables (dark/light mode)
+- Google Fonts — Space Grotesk, Syne
 
 ## Features
 
-- Hero, About, Skills, Projects, Experience, Education, Certifications, Achievements, Contact, Footer sections
-- Glassmorphism cards, gradient accents, smooth Framer Motion animations
-- Dark / light mode toggle (persisted in localStorage)
-- Fully responsive layout
-- SEO meta tags (Open Graph, Twitter Card, description, keywords)
-- Skill bars with scroll-triggered animation + category filter
-- Project cards with tech stack, GitHub link, live demo link, category filter
-- Animated stat counters
-- Loading screen, scroll progress bar, back-to-top button
-- Contact form with client-side validation
-- Resume download button + social links (LinkedIn, GitHub, Instagram, Email)
+- Dark / Light mode toggle
+- Animated skill bars, stat counters, scroll progress
+- Project cards with category filter
+- Contact form with validation
+- Fully responsive
 
-## Run locally in VS Code
-
-1. Open this folder in VS Code.
-2. Open a terminal (`` Ctrl+` ``) and install dependencies:
-
-   ```bash
-   npm install
-   ```
-
-3. Start the dev server:
-
-   ```bash
-   npm run dev
-   ```
-
-4. Open the printed local URL (usually `http://localhost:5173`) in your browser.
-
-## Build for production
+## Run Locally
 
 ```bash
-npm run build
-npm run preview
+git clone https://github.com/Akhileshkachhwaha26/akhilesh-portfolio.git
+cd akhilesh-portfolio
+npm install
+npm run dev
 ```
-
-The production build is written to the `dist/` folder — deploy it to Vercel, Netlify, GitHub Pages, or any static host.
 
 ## Customize
 
-- **Content / data**: edit `src/data.js` — skills, projects, education, experience, certifications, achievements, social links.
-- **Colors / theme**: edit CSS variables in `src/index.css` (`:root` for dark mode, `[data-theme="light"]` for light mode).
-- **Resume file**: drop your PDF into the `public/` folder as `Akhilesh_Kachhwaha_Resume.pdf` (already linked from the Hero section's Resume button), or update the path in `src/components/Hero.jsx`.
-- **Contact form backend**: the form currently simulates sending (see `src/components/ContactForm.jsx`). Wire it up to a real service such as Formspree, EmailJS, or your own API endpoint by replacing the `setTimeout` in `handleSubmit`.
+Edit `src/data.js` to update skills, projects, education, and links.
 
-## Project structure
+---
 
-```
-src/
-  components/      All section + UI components
-  data.js          Centralized content (skills, projects, etc.)
-  hooks.js          Custom hooks (scroll spy, counters, theme, scroll progress)
-  App.jsx          Root component, wires sections together
-  main.jsx         React entry point
-  index.css        Global styles + theme variables
-index.html         HTML shell + SEO meta tags
-```
+Made by **Akhilesh Kachhwaha** · B.Tech AI & ML · SRIT Jabalpur
